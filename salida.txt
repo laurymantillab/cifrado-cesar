@@ -1,0 +1,2 @@
+Palabra original: 123456789
+Palabra cifrada: 123456789
